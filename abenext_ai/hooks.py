@@ -66,3 +66,13 @@ scheduler_events = {
         "0 10 * * *": ["abenext_ai.collections_agent.agent.daily"],
     },
 }
+
+ 
+# Optional external MCP tools. FAC discovers these only when Custom Tools is enabled.
+# No FAC import is required during ordinary app startup.
+assistant_tools = [
+    "abenext_ai.fac_accounting_tools.GetPrintPDF",
+    "abenext_ai.fac_accounting_tools.BulkExportPDF",
+    "abenext_ai.fac_accounting_tools.UploadFile",
+    "abenext_ai.fac_accounting_tools.ReconcilePayments",
+]
